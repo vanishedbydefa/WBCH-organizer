@@ -775,6 +775,18 @@
                 "episode": 4,
                 "hash": "ca1ce3c06bbd8060bd0309ee112941ef6746a5f33fa4bb14fbf224daf2229e92",
                 "tags": ["no-beatbar"]
+            },
+            {
+                "name": "WBCH S07E05 Normal-Version - Everybody Loves BBC",
+                "episode": 5,
+                "hash": "9e7fab117a9ec96e21ca587fb3a7bb4ae9832680194f19bfc7fc8a6a7c11af7e",
+                "tags": []
+            },
+            {
+                "name": "WBCH S07E05 Explicit-Version - Everybody Loves BBC",
+                "episode": 5,
+                "hash": "e1880f603262dd9f1555ff9173953f560e1dc18c355e242d7fdf09abeaf1ab64",
+                "tags": ["explicit"]
             }
         ],
 
