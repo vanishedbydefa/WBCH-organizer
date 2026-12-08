@@ -771,10 +771,10 @@
                 "tags": ["explicit"]
             },
             {
-                "name": "WBCH S07E04 NoBeatbar-Version - Whiteboi Tryptych (Journey Of A Whiteboi)",
+                "name": "WBCH S07E04 Raw-Version - Whiteboi Tryptych (Journey Of A Whiteboi)",
                 "episode": 4,
                 "hash": "ca1ce3c06bbd8060bd0309ee112941ef6746a5f33fa4bb14fbf224daf2229e92",
-                "tags": ["no-beatbar"]
+                "tags": ["raw"]
             },
             {
                 "name": "WBCH S07E05 Normal-Version - Everybody Loves BBC",
@@ -787,6 +787,12 @@
                 "episode": 5,
                 "hash": "e1880f603262dd9f1555ff9173953f560e1dc18c355e242d7fdf09abeaf1ab64",
                 "tags": ["explicit"]
+            },
+            {
+                "name": "WBCH S07E05 Raw-Version - Everybody Loves BBC",
+                "episode": 5,
+                "hash": "890d18af8c6627e8f202def78bf9ffed39076ea13e321ace186b5de84e53eb28",
+                "tags": ["raw"]
             }
         ],
 
